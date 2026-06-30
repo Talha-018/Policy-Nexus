@@ -46,8 +46,3 @@ Combined Dataset:
 - Insurance coverage varied significantly across states.
 - Survey period, BPL status, and state were the most influential predictors according to SHAP analysis.
 
----
-
-- Incorporate additional demographic variables such as caste and religion.
-- Perform a more detailed state-level causal analysis.
-- Explore alternative machine learning models for comparison.
